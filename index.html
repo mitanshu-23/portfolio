@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mitanshu Kelaiya — Backend Software Engineer (Rust)</title>
+<meta name="description" content="Mitanshu Kelaiya — Backend Software Engineer building monitoring, real-time, backup and recovery, and access-control systems in async Rust.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+<script>try{if(!sessionStorage.getItem('booted'))document.documentElement.classList.add('boot-on')}catch(e){}</script>
+</head>
+<body>
+
+<!-- Boot screen: shown once per browser session; needs JS, so it never blocks the page without it -->
+<div class="boot" id="boot" role="dialog" aria-modal="true" aria-labelledby="boot-title">
+  <div class="boot-lines" id="bootLines">
+    <p class="okk-line"><span class="okk">[ OK ]</span> Loading profile: mitanshu-kelaiya</p>
+    <p class="boot-q" id="boot-title">Select a target:</p>
+    <div class="boot-opts">
+      <button type="button" class="boot-opt" data-target="build">
+        <span class="opt-cmd"><span class="ps">$</span> cargo build</span>
+        <span class="opt-desc">Download resume (PDF)</span>
+        <kbd>B</kbd>
+      </button>
+      <button type="button" class="boot-opt" data-target="run">
+        <span class="opt-cmd"><span class="ps">$</span> cargo run</span>
+        <span class="opt-desc">Render portfolio</span>
+        <kbd>R</kbd>
+      </button>
+    </div>
+    <p class="boot-hint">Press Enter to run</p>
+  </div>
+</div>
+
+<div class="page">
+
+  <header class="topbar">
+    <a href="#" class="brand">mitanshu<span>.rs</span></a>
+    <nav>
+      <a href="#systems">/systems</a>
+      <a href="#log">/log</a>
+      <a href="#open-source">/open-source</a>
+      <a href="#stack">/stack</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Mitanshu Kelaiya</h1>
+    <p class="role">Backend Software Engineer · Rust</p>
+    <p class="lead">
+      I build the systems that keep other systems healthy: <b>real-time monitoring</b>,
+      <b>WebSocket notifications</b>, <b>backup and recovery workflows</b> and <b>role-based access control (RBAC)</b>,
+      mostly in async Rust with Axum and Tokio.
+    </p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:kelaiyamitanshu@gmail.com">Get in touch</a>
+      <a class="btn" href="https://github.com/mitanshu-23" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener">Resume.pdf</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="k">Primary</div><div class="v">Rust · JavaScript</div></div>
+    <div class="stat"><div class="k">Experience</div><div class="v">2 yrs <small>Rust</small></div></div>
+    <div class="stat"><div class="k">Open source</div><div class="v">1 <small>merged PR</small></div></div>
+    <div class="stat"><div class="k">Based in</div><div class="v">Ahmedabad <small>IN</small></div></div>
+  </div>
+
+  <!-- Systems -->
+  <section id="systems">
+    <div class="sec-head"><h2>Systems I've built</h2><span>@ Inventyv Software Services</span></div>
+
+    <div class="services">
+
+      <article class="svc wide">
+        <span class="svc-name">backup-recovery</span>
+        <h3>Data Backup &amp; Recovery System</h3>
+        <p>Prevents data loss during pod restarts by running each backup through a lifecycle of preprocessing, backup, pull and cleanup phases. Status tracking and monitoring help DevOps teams detect and troubleshoot issues faster.</p>
+        <div class="chips"><span>Backup &amp; Recovery</span><span>Lifecycle Workflow</span><span>Monitoring</span></div>
+      </article>
+
+      <article class="svc">
+        <span class="svc-name">tls-sync</span>
+        <h3>SSL/TLS Certificate Sync</h3>
+        <p>A scheduled service that keeps certificates consistent across multiple data centres, supporting failover and uninterrupted encrypted traffic.</p>
+        <div class="chips"><span>SSL/TLS</span><span>Scheduled Service</span><span>Multi-DC Failover</span></div>
+      </article>
+
+      <article class="svc">
+        <span class="svc-name">ticket-monitor</span>
+        <h3>Real-Time Ticket Monitoring</h3>
+        <p>Groups support tickets into age-based buckets so they're resolved by priority, improving customer support response.</p>
+        <div class="chips"><span>Real-Time</span><span>Monitoring</span></div>
+      </article>
+
+      <article class="svc">
+        <span class="svc-name">ws-notify</span>
+        <h3>WebSocket Notification Service</h3>
+        <p>Real-time payroll reminders with integrated task assignment, improving coordination and reducing payroll processing delays.</p>
+        <div class="chips"><span>WebSockets</span><span>Real-Time</span></div>
+      </article>
+
+      <article class="svc">
+        <span class="svc-name">qms-rbac</span>
+        <h3>RBAC for Quality Management</h3>
+        <p>Role-based access control and workflow-driven risk management for an enterprise Quality Management platform.</p>
+        <div class="chips"><span>RBAC</span><span>Risk Workflows</span></div>
+      </article>
+
+      <article class="svc">
+        <span class="svc-name">dialer-pipeline</span>
+        <h3>Batch Processing with Polars</h3>
+        <p>Batch data pipelines that generate call dialer lists, with optimized data transformation.</p>
+        <div class="chips"><span>Polars</span><span>Batch Processing</span><span>Data Transformation</span></div>
+      </article>
+
+      <article class="svc">
+        <span class="svc-name">schedule-planner</span>
+        <h3>Project Schedule Planner</h3>
+        <p>Automated scheduling that allocates agents across peak and off-peak seasons using skill-based resource and demand planning.</p>
+        <div class="chips"><span>Scheduling</span><span>Resource Planning</span></div>
+      </article>
+
+    </div>
+
+    <p class="also"><b>Also:</b> internal automation tools for data correction, data management and business insights, plus new features and workflow optimizations in legacy codebases.</p>
+  </section>
+
+  <!-- Event log -->
+  <section id="log">
+    <div class="sec-head"><h2>Event log</h2><span>career.log</span></div>
+    <div class="log">
+      <div class="row">
+        <span class="t">2025-06</span><span class="lvl ok">FULL-TIME</span>
+        <span class="msg">Software Developer · Inventyv Software Services<small>Building the systems above in async Rust.</small></span>
+      </div>
+      <div class="row">
+        <span class="t">2024-12</span><span class="lvl info">INTERN</span>
+        <span class="msg">Software Developer Intern · Inventyv Software Services<small>Contributed to an Internal Audit Management System that automates audits for quality and compliance, implementing RBAC and todo-driven workflows. Used TiKV and Elasticsearch for data storage and querying, and applied industry-standard logging and configuration management practices.</small></span>
+      </div>
+      <div class="row">
+        <span class="t">2021-25</span><span class="lvl edu">EDU</span>
+        <span class="msg">B.Tech, Computer Science &amp; Engineering<small>Charotar University of Science and Technology (CHARUSAT) · CGPA 9.12/10</small></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Open source -->
+  <section id="open-source">
+    <div class="sec-head"><h2>Open source</h2><span>upstream contributions</span></div>
+    <div class="log">
+      <div class="row">
+        <span class="t">#125</span><span class="lvl ok">MERGED</span>
+        <span class="msg">conda-incubator/conda-mirror · Rust
+          <small>Added real-time download speed tracking to the CLI, using a rolling 20-second window algorithm with human-readable throughput display during package mirroring.</small>
+          <a href="https://github.com/conda-incubator/conda-mirror/pull/125" target="_blank" rel="noopener">view pull request →</a>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stack -->
+  <section id="stack">
+    <div class="sec-head"><h2>Stack</h2><span>Cargo.toml</span></div>
+    <div class="deps">
+      <div class="sec">[languages]</div>
+      <div><span class="key">primary</span> &nbsp;= [<span class="str">"rust"</span>, <span class="str">"javascript"</span>]<br><span class="key">dsa</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= [<span class="str">"c++"</span>]<br><span class="key">familiar</span> = [<span class="str">"java"</span>]</div>
+      <div class="sec">[frameworks]</div>
+      <div><span class="key">backend</span> = [<span class="str">"axum"</span>, <span class="str">"tokio"</span>, <span class="str">"express"</span>]<br><span class="key">data</span> &nbsp;&nbsp;&nbsp;= [<span class="str">"polars"</span>]<br><span class="key">frontend</span> = [<span class="str">"react"</span>]</div>
+      <div class="sec">[data-stores-and-messaging]</div>
+      <div><span class="key">stores</span> &nbsp;&nbsp;= [<span class="str">"tikv"</span>, <span class="str">"tidb"</span>, <span class="str">"elasticsearch"</span>, <span class="str">"mongodb"</span>]<br><span class="key">messaging</span> = [<span class="str">"kafka"</span>]</div>
+      <div class="sec">[tools]</div>
+      <div><span class="key">use</span> = [<span class="str">"git"</span>, <span class="str">"docker"</span>]</div>
+      <div class="sec">[concepts]</div>
+      <div><span class="key">know</span> = [<span class="str">"async &amp; concurrent programming"</span>, <span class="str">"websockets"</span>, <span class="str">"real-time monitoring"</span>, <span class="str">"backup &amp; recovery"</span>, <span class="str">"rbac"</span>, <span class="str">"batch data processing"</span>, <span class="str">"logging"</span>]</div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Mitanshu Kelaiya</span>
+    <span><a href="mailto:kelaiyamitanshu@gmail.com">kelaiyamitanshu@gmail.com</a> · <a href="https://github.com/mitanshu-23" target="_blank" rel="noopener">github.com/mitanshu-23</a></span>
+  </footer>
+
+</div>
+
+<script src="js/boot.js"></script>
+</body>
+</html>
