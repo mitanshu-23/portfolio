@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <title>Mitanshu Kelaiya — Resume</title>
 <style>
-  @page { size: A4; margin: 13mm 15mm; }
+  @page { size: A4; margin: 11mm 14mm; }
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { font-family: "Times New Roman", "Liberation Serif", Times, serif; font-size: 10.6pt; line-height: 1.32; color: #000; }
+  body { font-family: "Times New Roman", "Liberation Serif", Times, serif; font-size: 10.6pt; line-height: 1.29; color: #000; }
   a { color: #1a4fb4; text-decoration: none; }
   header { text-align: center; }
   h1 { font-size: 21pt; letter-spacing: .5px; }
@@ -34,7 +34,7 @@
 
 <h2>Technical Skills</h2>
 <ul class="skills">
-  <li><b>Languages:</b> Rust, JavaScript (primary); C++ (DSA); Java (familiar)</li>
+  <li><b>Languages:</b> Rust, JavaScript; C++ (DSA); Java (familiar)</li>
   <li><b>Backend &amp; Frameworks:</b> Axum, Tokio, Express.js, Polars, React.js</li>
   <li><b>Data Stores &amp; Messaging:</b> TiKV, TiDB, Elasticsearch, MongoDB, Kafka</li>
   <li><b>Tools:</b> Git, Docker</li>
@@ -44,19 +44,20 @@
 <h2>Work Experience</h2>
 <div class="row"><span><b>Software Developer</b> | Inventyv Software Services Pvt. Ltd. | Ahmedabad, Gujarat</span><span>Jun 2025 – Present</span></div>
 <ul>
-  <li>Built a <b>data backup and recovery system</b> that prevents data loss during pod restarts, orchestrating a lifecycle of preprocessing, backup, pull, and cleanup phases, with status tracking and monitoring that sped up issue detection and troubleshooting for DevOps teams.</li>
-  <li>Developed a scheduled <b>SSL/TLS certificate synchronization service</b> across multiple data centres, keeping certificates consistent to support failover and uninterrupted encrypted traffic.</li>
-  <li>Built a <b>real-time ticket monitoring system</b> that groups support tickets into age-based buckets, enabling priority-based resolution and faster customer support response.</li>
-  <li>Implemented a <b>WebSocket</b>-based real-time notification service for payroll reminders with integrated task assignment, improving coordination and reducing payroll processing delays.</li>
-  <li>Implemented <b>role-based access control (RBAC)</b> and workflow-driven risk management for an enterprise <b>Quality Management</b> platform, strengthening security, governance, and issue resolution.</li>
-  <li>Built <b>Polars</b>-based batch data processing pipelines to generate call dialer lists, optimizing data transformation.</li>
-  <li>Developed and enhanced the <b>Project Schedule Planner</b>, an automated scheduling system that allocates agents across peak and off-peak seasons using skill-based resource and demand planning.</li>
+  <li>Built a Rust-based <b>data backup and recovery system</b> that prevents data loss during pod restarts, orchestrating a lifecycle of preprocessing, backup, pull, and cleanup phases, with status tracking and monitoring that sped up issue detection and troubleshooting for DevOps teams.</li>
+  <li>Developed a scheduled <b>SSL/TLS certificate synchronization service</b> in Rust across multiple data centres, keeping certificates consistent to support failover and uninterrupted encrypted traffic.</li>
+  <li>Built a <b>real-time ticket monitoring system</b> in Rust that groups support tickets into age-based buckets, enabling priority-based resolution and faster customer support response.</li>
+  <li>Implemented a <b>WebSocket</b>-based real-time notification service in Rust for payroll reminders with integrated task assignment, improving coordination and reducing payroll processing delays.</li>
+  <li>Implemented <b>role-based access control (RBAC)</b> and workflow-driven risk management in Rust for an enterprise <b>Quality Management</b> platform, strengthening security, governance, and issue resolution.</li>
+  <li>Built Rust batch data processing pipelines with <b>Polars</b> to generate call dialer lists, optimizing data transformation.</li>
+  <li>Improved parallel processing of multiple <b>documents</b> in <b>JavaScript</b> by replacing batched <b>Promise.all</b> with a <b>promise pool</b> that starts the next task as soon as one completes, removing idle waits on the slowest document.</li>
+  <li>Developed and enhanced the <b>Project Schedule Planner</b>, a Rust-based automated scheduling system that allocates agents across peak and off-peak seasons using skill-based resource and demand planning.</li>
   <li>Built internal automation tools for data correction, data management, and business insight extraction, and extended legacy codebases with new features and workflow optimizations to improve maintainability.</li>
 </ul>
 
 <div class="row"><span><b>Software Developer Intern</b> | Inventyv Software Services Pvt. Ltd. | Ahmedabad, Gujarat</span><span>Dec 2024 – May 2025</span></div>
 <ul>
-  <li>Contributed to an <b>Internal Audit Management System</b> that automates internal audits for quality and compliance, implementing <b>RBAC</b> and todo-driven workflows.</li>
+  <li>Contributed to a Rust-based <b>Internal Audit Management System</b> that automates internal audits for quality and compliance, implementing <b>RBAC</b> and todo-driven workflows.</li>
   <li>Used <b>TiKV</b> and <b>Elasticsearch</b> for data storage, querying, and management.</li>
   <li>Applied industry-standard logging practices and application configuration management within enterprise development workflows.</li>
 </ul>
@@ -68,6 +69,6 @@
 </ul>
 
 <h2>Education</h2>
-<div class="row"><span><b>B.Tech in Computer Science and Engineering</b> | Charotar University of Science and Technology | CGPA: 9.12/10</span><span>2021 – 2025</span></div>
+<div class="row"><span><b>B.Tech in Computer Science and Engineering</b> | Charotar University of Science and Technology | <span style="white-space:nowrap">CGPA: 9.12/10</span></span><span>2021 – 2025</span></div>
 </body>
 </html>
